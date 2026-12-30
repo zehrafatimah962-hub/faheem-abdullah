@@ -1,0 +1,25 @@
+{
+  "projects": [
+    {
+      "id": "mya5hjah-hy51qp",
+      "name": "Preview test",
+      "createdAt": "2026-12-30T13:08:07.531Z",
+      "updatedAt": "2026-12-30T13:08:07.531Z",
+      "conversations": []
+    },
+    {
+      "id": "mya5fee9-i1sdfo",
+      "name": "Untitled project",
+      "createdAt": "2026-12-30T13:06:27.874Z",
+      "updatedAt": "2026-12-30T13:06:27.874Z",
+      "conversations": []
+    },
+    {
+      "id": "mya5cbw9-g06t7c",
+      "name": "Test project",
+      "createdAt": "2026-12-30T13:04:04.669Z",
+      "updatedAt": "2026-12-30T13:04:04.669Z",
+      "conversations": []
+    }
+  ]
+}
